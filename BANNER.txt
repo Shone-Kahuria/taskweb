@@ -1,0 +1,28 @@
+
+ _____ _  ___ _  ___   _ ___ ___ _____
+|_   _/_\/ __| |/ / \ | | __/ __|_   _|
+  | |/ _ \__ \ ' <| .` | _|\__ \ | |
+  |_/_/ \_\___/_|\_\_|\_|___|___/ |_|
+
+      🐝 Student Task Manager 🐝
+   Where Productivity Meets Organization
+
+========================================
+      WELCOME TO YOUR HIVE!
+========================================
+
+Features at a Glance:
+📝 Task Management
+🔔 Smart Reminders  
+📊 Progress Tracking
+📅 Calendar View
+🎨 Beautiful Bee Theme
+📱 Mobile Responsive
+
+Built with: Flask + PostgreSQL + Bootstrap
+Theme: Bee & Honeycomb (Yellow & Black)
+
+Get Started: See QUICKSTART.md
+Documentation: See README.md
+
+Happy Task Managing! 🍯
